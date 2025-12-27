@@ -116,16 +116,16 @@ foreach ($fecha as $dia) {
     }
 }
 
-function buscar_vuelos($destino, $fecha, $viajes)
-{
-    $vuelos_encontrados = [];
-    foreach ($viajes as $viaje) {
-        if ($viaje->destino == $destino && $viaje->fecha == $fecha) {
-            $vuelos_encontrados[] = $viaje;
-        }
-    }
-    return $vuelos_encontrados;
-}
+#function buscar_vuelos($destino, $fecha, $viajes)
+#{
+    #$vuelos_encontrados = [];
+    #foreach ($viajes as $viaje) {
+        #if ($viaje->destino == $destino && $viaje->fecha == $fecha) {
+        # $vuelos_encontrados[] = $viaje;
+        #}
+    #}
+    #return $vuelos_encontrados;
+#}
 function buscar_vuelos_hora($destino, $fecha, $hora, $viajes)
 {
     
