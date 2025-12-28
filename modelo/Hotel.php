@@ -13,14 +13,20 @@ class Hotel
     public $id;
     public $bd;
     public $cantidad_reservas;
+    public $habitacion_basica;
+    public $habitacion_estandar;
+    public $habitacion_vip;
 
-    public function __construct($nombre = null, $precio = null, $direccion = null, $disponibles = null)
+    public function __construct($nombre = null, $precio = null, $direccion = null, $disponibles = null,$habitacion_basica=null,$habitacion_estandar=null,$habitacion_vip=null)
     {
         $this->nombre = $nombre;
         $this->precio = $precio;
         $this->direccion = $direccion;
         $this->disponibles = $disponibles;
         $this->bd = new Base_de_datos();
+        $this-> habitacion_basica=$habitacion_basica;
+        $this -> habitacion_estandar=$habitacion_estandar;
+        $this->habitacion_vip=$habitacion_vip;
     }
 
     public function crear()
@@ -58,6 +64,7 @@ class Hotel
             $this->precio = $fila['precio'];
             $this->direccion = $fila['direccion'];
             $this->disponibles = $fila['disponibles'];
+
         }
         $stmt->close();
     }
