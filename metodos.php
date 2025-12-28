@@ -116,16 +116,24 @@ foreach ($fecha as $dia) {
     }
 }
 
-#function buscar_vuelos($destino, $fecha, $viajes)
-#{
-    #$vuelos_encontrados = [];
-    #foreach ($viajes as $viaje) {
-        #if ($viaje->destino == $destino && $viaje->fecha == $fecha) {
-        # $vuelos_encontrados[] = $viaje;
-        #}
-    #}
-    #return $vuelos_encontrados;
-#}
+function buscar_vuelos($destino, $fecha, $viajes)
+{
+    $vuelos_encontrados = [];
+    foreach ($viajes as $viaje) {
+        if ($viaje->destino == $destino && $viaje->fecha == $fecha) {
+        $vuelos_encontrados[] = $viaje;
+        }
+    }
+    return $vuelos_encontrados;
+}
+/** 
+* esta funcion sirve para que con el foreach recorre el array viajes para encontrar el vuelo por hora.
+* @param $destino es el vuelo que estas buscando.
+* @param $fecha es el dia que se quiere encontrar vuelo
+* @param $hora es la hora de viaje
+* @param $viajes array donde estan los destinos.
+* @return retorna el viaje encontrado o null si no lo encontro.
+*/
 function buscar_vuelos_hora($destino, $fecha, $hora, $viajes)
 {
     
