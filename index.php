@@ -1,5 +1,6 @@
 <?php
 include_once 'metodos.php';
+include_once 'vista_confirmacion_reserva.php'; 
 if (empty($_POST)) {
     $errores[] = "Debe indicar un destino.";
     $pantallazo = [];
