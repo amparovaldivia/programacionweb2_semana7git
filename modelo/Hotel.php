@@ -13,9 +13,9 @@ class Hotel
     public $id;
     public $bd;
     public $cantidad_reservas;
-    public $habitacion_basica;
-    public $habitacion_estandar;
-    public $habitacion_vip;
+    public $habitacion_basica; #atributo nuevo
+    public $habitacion_estandar; #atributo nuevo
+    public $habitacion_vip; #atributo nuevo
 
     public function __construct($nombre = null, $precio = null, $direccion = null, $disponibles = null,$habitacion_basica=null,$habitacion_estandar=null,$habitacion_vip=null)
     {
